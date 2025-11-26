@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878630940638",
+    "project_id": "pizzarias-t3",
+    "storage_bucket": "pizzarias-t3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878630940638:android:6def967e83c431cbbe374f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_pizzaria_t3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGIA5VvFE9rDwrK9z2rqWvHrMwXHRixt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
